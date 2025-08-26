@@ -1,0 +1,23 @@
+<h2>Listado de Vuelos</h2>
+{% for vuelo in vuelos %}
+
+<p>{{vuelo.id}}</p>
+
+{% if vuelo.tipo == "Internacional" %}
+<p><b>{{vuelo.nombre}}</b></p>
+{% else %}
+<p>{{vuelo.nombre}}</p>
+{% endif %}
+
+<p>{{vuelo.tipo}}</p>
+
+{% if vuelo.tipo == "Nacional" %}
+<p style="color:blue">{{vuelo.precio}}</p>
+{% else %}
+<p>{{vuelo.precio}}</p>
+{% endif %}
+
+{% endfor %}
+
+
+
